@@ -45,7 +45,7 @@ I am a dedicated **Software Engineering student** at **King Fahd University of P
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdullahB8mi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Abdullah's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdullahB8mi&show_icons=true&theme=tokyonight&hide_border=true" alt="Abdullah's GitHub Stats" />
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdullahB8mi&theme=tokyonight&hide_border=true" alt="Abdullah's Streak" />
   <br/>
