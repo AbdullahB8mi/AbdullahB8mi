@@ -2,7 +2,7 @@
 <h3 align="center">Cybersecurity Enthusiast & Software Engineer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdullah-al-buqami-71797423a">
+  <a href="www.linkedin.com/in/abdullah-al-buqami">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:abdullahb8mi@outlook.com">
